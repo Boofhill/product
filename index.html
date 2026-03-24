@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Стили макияжа в разных социальных группах</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: #2c2c2c;
+            background-color: #fefefe;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        header {
+            background: white;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+            background: rgba(255,255,255,0.95);
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            flex-wrap: wrap;
+        }
+        .logo {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: #c96a8d;
+        }
+        .nav-links {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            list-style: none;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: #2c2c2c;
+            font-weight: 500;
+            transition: color 0.3s;
+            font-size: 0.95rem;
+        }
+        .nav-links a:hover {
+            color: #c96a8d;
+        }
+        section {
+            padding: 70px 0;
+            border-bottom: 1px solid #f0e6ea;
+        }
+        section:last-child {
+            border-bottom: none;
+        }
+        .section-title {
+            font-size: 2rem;
+            color: #c96a8d;
+            margin-bottom: 1.5rem;
+            position: relative;
+            display: inline-block;
+        }
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: #e0b2c2;
+            border-radius: 3px;
+        }
+        .text-block {
+            margin-bottom: 2rem;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        .card {
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+            transition: transform 0.2s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+        }
+        .card p {
+            padding: 15px 18px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: #4a4a4a;
+            background: white;
+        }
+        .single-img {
+            margin: 30px 0;
+            text-align: center;
+        }
+        .single-img img {
+            width: 100%;
+            max-width: 800px;
+            max-height: 550px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            margin: 0 auto;
+            display: block;
+        }
+        .caption {
+            margin-top: 12px;
+            font-size: 0.9rem;
+            color: #888;
+            text-align: center;
+        }
+        footer {
+            background: #faf5f7;
+            padding: 30px 0;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #7a6a70;
+            border-top: 1px solid #f0e6ea;
+        }
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 12px;
+            }
+            .nav-links {
+                justify-content: center;
+                gap: 1rem;
+            }
+            .section-title {
+                font-size: 1.6rem;
+            }
+            section {
+                padding: 50px 0;
+            }
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+            .card img {
+                height: 250px;
+            }
+            .single-img img {
+                max-height: 350px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <div class="logo">✨ Стили макияжа ✨</div>
+            <ul class="nav-links">
+                <li><a href="#intro">Введение</a></li>
+                <li><a href="#history">История</a></li>
+                <li><a href="#styles">Стили</a></li>
+                <li><a href="#business">Деловой стиль</a></li>
+                <li><a href="#subcultures">Субкультуры</a></li>
+                <li><a href="#agegender">Возраст и гендер</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- Введение -->
+    <section id="intro">
+        <div class="container">
+            <h2 class="section-title">Макияж как социальный код</h2>
+            <div class="text-block">
+                <p>Макияж — это не просто способ подчеркнуть красоту, но и мощный инструмент коммуникации. В разные эпохи и в разных социальных группах он помогал обозначать статус, профессию, возраст и даже мировоззрение. Сегодня стиль макияжа может рассказать о человеке больше, чем слова: офисный нюд, готическая эстетика, дерзкий панк или K‑pop сияние — каждый выбор вписан в контекст социальной группы.</p>
+                <p>В этом проекте мы исследуем, как макияж связан с профессиональными сообществами, молодёжными субкультурами, возрастными и гендерными особенностями.</p>
+            </div>
+            <div class="single-img">
+                <img src="https://www.makeupers.ru/i/item/226/raboti-pet-makgrat4.jpg" alt="Разнообразие стилей макияжа">
+                <div class="caption">Разнообразие стилей макияжа</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- История -->
+    <section id="history">
+        <div class="container">
+            <h2 class="section-title">История развития макияжа</h2>
+            <div class="text-block">
+                <p>Первые упоминания о декоративной косметике относятся к Древнему Египту, где макияж имел сакральное значение и указывал на социальный статус. В Древней Греции ценилась естественность, а в эпоху рококо аристократы покрывали лица белилами и румянами. В XX веке макияж стал массовым явлением: Голливуд задавал стандарты, а субкультуры превратили его в инструмент бунта.</p>
+            </div>
+            <div class="gallery">
+                <div class="card">
+                    <img src="https://www.ultimavoce.it/wp-content/uploads/2020/10/Make-up-pericoloso.jpg" alt="Древнеегипетский макияж">
+                    <p>Древний Египет: подводка из галенита, зелёные тени — статус и защита</p>
+                </div>
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/cf/75/81/cf7581746e901e3deba0ec05eab53dc4.jpg" alt="Макияж эпохи Возрождения">
+                    <p>Эпоха Возрождения: бледная кожа, румяна — идеал красоты</p>
+                </div>
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/30/ed/c1/30edc1fb084faeb0b25198639e736b28.jpg" alt="Голливудский макияж">
+                    <p>Середина XX века: голливудский гламур, стрелки, красная помада</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Основные стили макияжа -->
+    <section id="styles">
+        <div class="container">
+            <h2 class="section-title">Основные стили макияжа</h2>
+            <div class="text-block">
+                <p>Натуральный (нюд) — универсален для работы и повседневности. Классический (смоки айс, стрелки) — элегантный вечерний вариант. Авангардный — выход за рамки, используется в субкультурах и на подиумах.</p>
+            </div>
+            <div class="gallery">
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/b5/cc/64/b5cc64a20a759ecb9f695e9c99b02915.jpg" alt="Nude макияж">
+                    <p>Натуральный (nude): акцент на ухоженную кожу, минимум цвета</p>
+                </div>
+                <div class="card">
+                    <img src="https://avatars.mds.yandex.net/i?id=e497989212e15c1efdebcebc81d91345b238a37d-10093736-images-thumbs&n=13" alt="Smoky eyes">
+                    <p>Классический смоки айс — выразительный вечерний образ</p>
+                </div>
+                <div class="card">
+                    <img src="https://avatars.mds.yandex.net/i?id=046ae14066d1d238569e9a1267999378_l-3027871-images-thumbs&n=13" alt="Авангардный макияж">
+                    <p>Авангард: яркие линии, нестандартные формы, творческое самовыражение</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Деловой стиль -->
+    <section id="business">
+        <div class="container">
+            <h2 class="section-title">Деловой стиль: офисная культура</h2>
+            <div class="text-block">
+                <p>В корпоративной среде макияж подчиняется правилам дресс-кода. В консервативных отраслях приветствуется максимальная естественность: тональный крем, лёгкая тушь, нейтральная помада. В креативных индустриях допустимы эксперименты, но уместность остаётся главным принципом. Деловой макияж транслирует профессионализм и самодисциплину.</p>
+            </div>
+            <div class="single-img">
+                <img src="https://tolko-tebe.ru/pics/news/image_skp2xp491a0d8dab.JPG" alt="Деловой макияж">
+                <div class="caption">Пример делового макияжа: свежесть и аккуратность</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Молодёжные субкультуры -->
+    <section id="subcultures">
+        <div class="container">
+            <h2 class="section-title">Субкультуры: визуальная идентичность</h2>
+            <div class="text-block">
+                <p>Макияж в молодёжных субкультурах — это маркер принадлежности. Готы выбирают матовую бледность, чёрные стрелки и тёмную помаду. Панки используют кислотные цвета, отрицая стандарты. К-поп стиль подарил сияющую кожу, градиентные губы и блеск. Интернет-субкультуры смешивают элементы аниме, готики и стритстайла.</p>
+            </div>
+            <div class="gallery">
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/0c/3e/0a/0c3e0a70b2c46267805ede7144ca586f.jpg" alt="Готический макияж">
+                    <p>Готика: бледная кожа, тёмные тени, чёрная или бордовая помада</p>
+                </div>
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/ae/5c/4e/ae5c4e520c109c6e0b567b400255b0e4.jpg" alt="Панк-макияж">
+                    <p>Панк: нарушение норм, яркие неестественные цвета, асимметрия</p>
+                </div>
+                <div class="card">
+                    <img src="https://i.pinimg.com/736x/01/91/85/0191855a18cc1854620608722f76d5ae.jpg" alt="K-pop макияж">
+                    <p>К-поп: сияющая кожа, градиент на губах, акцент на глаза</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Возраст, гендер, профессия -->
+    <section id="agegender">
+        <div class="container">
+            <h2 class="section-title">Возраст, гендер, профессия</h2>
+            <div class="text-block">
+                <p>С возрастом техника макияжа меняется: у молодёжи — эксперименты, в зрелом возрасте — качественные текстуры. Мужской макияж становится привычным. Профессиональная принадлежность также диктует стиль: визажисты могут позволить себе яркие образы, а педагоги выбирают сдержанность.</p>
+            </div>
+            <div class="gallery">
+                <div class="card">
+                    <img src="https://i.pinimg.com/originals/21/08/f2/2108f28d5f30b8a7a8fc2c7268581e72.jpg?nii=t" alt="Возрастной макияж">
+                    <p>Возрастной макияж: лёгкие текстуры, светлые оттенки, ухоженные брови</p>
+                </div>
+                <div class="card">
+                    <img src="https://avatars.mds.yandex.net/i?id=22f6be20cf11bb88d808670fe88ea464e504f439-12494930-images-thumbs&n=13" alt="Мужской макияж">
+                    <p>Мужской макияж: тонирование, коррекция, оформление бровей</p>
+                </div>
+                <div class="card">
+                    <img src="https://i.pinimg.com/originals/bf/48/16/bf4816ad4beb54af5d1778901432f073.jpg" alt="Профессиональный макияж">
+                    <p>Визажисты часто используют яркий макияж как часть профессионального имиджа</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>Проект на тему «Стили макияжа в разных социальных группах»<br>
+        Выполнила: студентка Беломестнова София Михайловна<br>
+        &copy; 2026 | Учебный проект</p>
+    </div>
+</footer>
+
+</body>
+</html>
